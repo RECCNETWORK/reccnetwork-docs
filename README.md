@@ -1,3 +1,8 @@
+<!--
+SPDX-License-Identifier: CC-BY-4.0
+Copyright (c) 2026 RECCNETWORK®. RECCNETWORK® — Blockchain Infrastructure & Ecosystem. This documentation is licensed CC BY 4.0; RECCNETWORK®, RECC, the logo and visual identity are reserved marks.
+-->
+
 # RECCNETWORK
 
 Documentación pública de la red RECCNETWORK para desarrolladores, operadores de nodos, validadores y usuarios.
@@ -25,7 +30,10 @@ Consulta los endpoints públicos publicados aquí. La última comprobación docu
 - [RECC Wallet y explorador](docs/wallet-dex-explorer.md)
 - [Puente BNB: estado](docs/bridge-status.md)
 - [Operación y seguridad](docs/operations-security.md)
+- [Condiciones de uso](docs/terms-of-use.md)
 - [Licencias y titularidad](LICENSING.md)
+- [Política de marcas](TRADEMARK.md)
+- [Ejemplos de desarrollo Apache-2.0](examples/README.md)
 
 Las guías describen el estado observado de la red. Comprueba los datos del runtime y del explorador antes de firmar transacciones: los parámetros que guarda la cadena pueden cambiar.
 

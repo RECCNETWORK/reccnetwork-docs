@@ -1,3 +1,8 @@
+<!--
+SPDX-License-Identifier: CC-BY-4.0
+Copyright (c) 2026 RECCNETWORK®. RECCNETWORK® — Blockchain Infrastructure & Ecosystem. This documentation is licensed CC BY 4.0; RECCNETWORK®, RECC, the logo and visual identity are reserved marks.
+-->
+
 # Contratos y activos
 
 ## Contratos inteligentes
@@ -16,7 +21,7 @@ No publiques seeds, claves de despliegue, contraseñas ni archivos `.env` reales
 
 ## Activo nativo
 
-RTS es el activo nativo. Su formato de Substrate usa 10 decimales y SS58 prefix `1985`. En el RPC EVM, el cliente usa la representación de cantidades de Ethereum. Las direcciones SS58 y EVM son formatos distintos.
+RTS es el activo nativo. Su formato de Substrate usa 10 decimales y SS58 prefix `1985`. El RPC EVM expone cantidades en el formato de Ethereum; verifica el factor de conversión entre unidades nativas y EVM antes de calcular o presentar saldos. Las direcciones SS58 y EVM son formatos distintos.
 
 ## Otros activos y DEX
 

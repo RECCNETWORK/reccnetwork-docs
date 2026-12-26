@@ -1,3 +1,8 @@
+<!--
+SPDX-License-Identifier: CC-BY-4.0
+Copyright (c) 2026 RECCNETWORK®. RECCNETWORK® — Blockchain Infrastructure & Ecosystem. This documentation is licensed CC BY 4.0; RECCNETWORK®, RECC, the logo and visual identity are reserved marks.
+-->
+
 # Qué es RECCNETWORK
 
 RECCNETWORK es una red blockchain independiente construida con tecnología del Polkadot SDK. La red pública observada responde con el nombre `RECCNETWORK`, runtime `specVersion` 109 y parámetros de cuenta publicados en [Arquitectura](architecture.md).
@@ -12,7 +17,7 @@ La red combina consenso Aura para producir bloques y GRANDPA para finalizarlos. 
 
 ## Activos y servicios
 
-RTS es el activo nativo usado por la red para saldos y comisiones. La cantidad de decimales depende de la interfaz: 10 en la representación nativa y formato Ethereum en el RPC compatible con EVM.
+RTS es el activo nativo usado por la red para saldos y comisiones. La propiedad pública de la red informa 10 decimales para la representación nativa. Si una integración usa el RPC EVM, interpreta las cantidades según el método consultado y confirma la conversión con la versión activa del runtime; no reutilices directamente unidades base Substrate como si fueran wei.
 
 La disponibilidad de intercambios depende de los pools y de su liquidez. Un panel, una ruta de código o un ticker no garantizan que exista mercado ni precio disponible.
 

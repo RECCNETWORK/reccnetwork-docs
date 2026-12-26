@@ -1,3 +1,8 @@
+<!--
+SPDX-License-Identifier: CC-BY-4.0
+Copyright (c) 2026 RECCNETWORK®. RECCNETWORK® — Blockchain Infrastructure & Ecosystem. This documentation is licensed CC BY 4.0; RECCNETWORK®, RECC, the logo and visual identity are reserved marks.
+-->
+
 # RECC Wallet y explorador
 
 ## RECC Wallet
@@ -12,9 +17,9 @@ Abre [reccscan.reccnetwork.com](https://reccscan.reccnetwork.com/). El explorado
 
 Para comprobar una transacción, busca su hash y confirma estado, bloque y finalización. Para consultar saldo, verifica que la dirección y el formato de activo correspondan a la red que tienes seleccionada.
 
-## Añadir RECCNETWORK a una billetera compatible
+## Conexión de RECC Wallet
 
-Para una billetera EVM compatible, usa estos datos:
+RECC Wallet es la billetera descrita en esta guía. Usa el endpoint de red que publica la aplicación. Los parámetros públicos son:
 
 ```text
 Network name: RECCNETWORK
@@ -23,7 +28,7 @@ Chain ID: 2007
 Currency symbol: RTS
 ```
 
-Para una billetera Substrate compatible, usa `wss://substrate.reccnetwork.com` y verifica SS58 prefix `1985`. Si falla, prueba el endpoint alternativo `wss://substrate2.reccnetwork.com`.
+El RPC Substrate principal es `wss://substrate.reccnetwork.com`, con SS58 prefix `1985`. El endpoint alternativo es `wss://substrate2.reccnetwork.com`.
 
 ## Swaps y puente
 
