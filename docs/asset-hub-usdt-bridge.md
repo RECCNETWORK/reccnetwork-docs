@@ -61,7 +61,7 @@ La tarifa corresponde al puente; las tarifas de transacción de Asset Hub y RECC
 
 No hay un número fijo de confirmaciones que esta guía prometa. El observer procesa bloques finalizados de Asset Hub y RECC. Espera la finalidad de la cadena de origen y luego la confirmación final del movimiento en destino.
 
-El umbral 3 de 5 es la autorización de la multisig de custodia para transferencias salientes de Asset Hub; no es una cantidad de confirmaciones de bloque.
+Para el ingreso, una transferencia finalizada de Asset Hub todavía debe superar la validación del bridge y obtener el umbral configurado de 3 de 5 firmas guardianas antes del crédito en RECC. Para la salida, el umbral 3 de 5 autoriza la transferencia de custodia en Asset Hub. Ninguno de esos umbrales es una cantidad de confirmaciones de bloque.
 
 El pipeline puede registrar estados internos como:
 
