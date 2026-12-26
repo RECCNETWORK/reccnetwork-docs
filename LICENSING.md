@@ -18,7 +18,7 @@ Esta tabla se basa en los manifiestos y encabezados del árbol de trabajo local 
 | Polkadot SDK en el checkout local | Basado en el commit [`6ab53982513b24e03de15736cb45a87e5daa6919`](https://github.com/paritytech/polkadot-sdk/tree/6ab53982513b24e03de15736cb45a87e5daa6919). El workspace raíz declara `GPL-3.0-only`; algunos paquetes declaran otras licencias. | Cumplir la licencia exacta de cada paquete y archivo. No aplicar GPL-3.0-only al SDK entero ni reemplazar avisos originales por una licencia RECC. |
 | Paquetes del SDK `sp-api` y `sc-service` | En ese checkout, `sp-api` declara `Apache-2.0`; `sc-service` declara `GPL-3.0-or-later WITH Classpath-exception-2.0`. | Los avisos y obligaciones son distintos. Consultar el manifiesto y archivo de licencia de cada crate usado por el build. |
 | Plantillas SoloChain node/runtime | Sus manifiestos individuales declaran `Unlicense`, pero los archivos locales tienen cambios RECC. | La licencia de la plantilla no convierte automáticamente los cambios RECC en Unlicense. Los archivos mezclados conservan los derechos y avisos del código heredado; separar y marcar aportes RECC antes de relicenciar esos archivos. |
-| Código fuente propio RECC: pallets `recc-bridge` y `recc-presale` | Sus `Cargo.toml` y fuentes Rust declaran `LicenseRef-RECCNETWORK-Proprietary`; cada paquete contiene [la licencia RECC](licenses/LICENSE-RECCNETWORK-Proprietary.md). El repositorio público de documentación no incluye estos archivos de código. | El cliente oficial se puede descargar, compilar y operar sin cambios como nodo o validador, sin autorización comercial individual. Modificar, redistribuir o comercializar estos componentes requiere licencia escrita de RECCNETWORK. Las modificaciones autorizadas deben publicarse y conservar el código original y sus avisos. |
+| Código fuente propio RECC: pallets `recc-bridge` y `recc-presale` | Sus `Cargo.toml` y fuentes Rust declaran `LicenseRef-RECCNETWORK-Proprietary`; cada paquete contiene [la licencia RECC](licenses/LICENSE-RECCNETWORK-Proprietary.md). El repositorio público de documentación no incluye estos archivos de código. | El cliente oficial se puede descargar, compilar y operar sin cambios como nodo o validador, sin autorización comercial individual. Modificar, redistribuir o comercializar estos componentes requiere licencia escrita de RECCNETWORK. Las modificaciones autorizadas deben entregarse a RECCNETWORK con el código completo y reproducible, conservar avisos y licencias, e identificar los archivos originales y los cambios. No se pueden distribuir ni comercializar salvo autorización escrita expresa; la publicación pública queda a criterio de RECCNETWORK, salvo acuerdo escrito en contrario. |
 | Contrato RECC y fixtures propios | El contrato y los fixtures locales declaran `LicenseRef-RECCNETWORK-Proprietary`. El baseline histórico `ReccBridgeVaultV1.sol` conserva `Apache-2.0`. | El contrato está en la categoría RECC de autorización. El baseline mantiene Apache-2.0; no se ha cambiado esa licencia. La condición de licencia no indica que el puente esté activo. |
 | RECC Wallet PWA, sitio y herramientas propias | Los archivos fuente RECC revisados llevan `SPDX-License-Identifier: LicenseRef-RECCNETWORK-Proprietary`; los paquetes con `package.json` declaran ese identificador y tienen copia de la licencia. Las dependencias conservan sus licencias. Estas fuentes no están en el repositorio público de documentación. | Consultar la licencia RECC para los permisos aplicables. La operación no modificada del cliente oficial como nodo o validador está permitida sin autorización comercial individual. Otros usos, modificaciones, redistribución o comercialización requieren licencia escrita. Las modificaciones autorizadas se publican y conservan avisos y código original. |
 | Aplicación móvil `apps/recc-wallet` | Su `package.json` declara `Apache-2.0`; el README local identifica origen SubWallet y el código incluye avisos SubWallet/Polkadot. | Conservar Apache-2.0 y todos los avisos de autores y dependencias. El repositorio local no conserva el commit exacto del origen, por lo que la revisión de procedencia no es línea por línea. |
@@ -33,6 +33,40 @@ Los archivos que llevan `SPDX-License-Identifier: LicenseRef-RECCNETWORK-Proprie
 El uso de esos archivos en otro producto, su redistribución, modificación o comercialización necesita una licencia escrita de RECCNETWORK. Si RECCNETWORK autoriza una modificación, la autorización escrita debe especificar alcance, componentes, derechos de uso, condiciones de distribución y, cuando corresponda, condiciones comerciales. Quien la realiza debe entregar a RECCNETWORK el código completo de las modificaciones y mejoras, incluidos los archivos necesarios para reproducirlas y compilarlas; conservar copyright, SPDX, licencias originales y procedencia; e identificar claramente archivos originales y cambios. No puede eliminar, sustituir ni limitar licencias de terceros. No puede distribuir ni comercializar los cambios salvo permiso escrito expreso. RECCNETWORK podrá evaluar, integrar, mantener, modificar y utilizar las mejoras conforme a los derechos acordados por escrito. La publicación pública y la incorporación al cliente oficial quedan a criterio de RECCNETWORK salvo acuerdo expreso. La autorización no transfiere automáticamente la titularidad del código original ni de las nuevas aportaciones; esos derechos deben acordarse expresamente. Crear un producto independiente que solo se conecta a RPC públicos no requiere una licencia de este código.
 
 Esta licencia propietaria no es una licencia de código abierto. Los componentes que declaran Apache-2.0, GPL, Unlicense u otra licencia abierta conservan sus propios permisos.
+
+## Visibilidad pública, licencias y derechos de uso
+
+La publicación de repositorios, archivos, documentación o código fuente en GitHub u otras plataformas públicas no implica, por sí sola, que RECCNETWORK conceda derechos de uso, modificación, reproducción, distribución, comercialización o sublicenciamiento sobre su contenido. La visibilidad pública y los permisos de propiedad intelectual son conceptos independientes.
+
+### 1. Contenido público
+
+El contenido publicado puede ser consultado y examinado por cualquier persona, salvo restricciones específicas de acceso. La posibilidad de visualizar, descargar o acceder técnicamente a un archivo no constituye autorización general para reutilizarlo, incorporarlo a otros proyectos, modificarlo o distribuirlo.
+
+### 2. Componentes de código abierto
+
+Únicamente se consideran de código abierto los componentes que RECCNETWORK identifique expresamente con una licencia de código abierto aplicable, como Apache License 2.0, MIT u otra licencia compatible. El uso, modificación, reproducción y distribución de dichos componentes se rige exclusivamente por los términos de su licencia correspondiente.
+
+### 3. Componentes propietarios
+
+Los archivos y componentes identificados bajo la licencia propietaria de RECCNETWORK permanecen sujetos a sus condiciones específicas. Su publicación para consulta pública no concede derechos generales de reproducción, modificación, distribución, comercialización, sublicenciamiento ni incorporación a productos de terceros. Cualquier permiso adicional deberá concederse expresamente y por escrito por RECCNETWORK.
+
+### 4. Componentes de terceros
+
+Los componentes, bibliotecas, dependencias y materiales pertenecientes a terceros conservan sus respectivas licencias y avisos originales. RECCNETWORK no pretende modificar, sustituir ni ampliar los derechos concedidos por los titulares de dichos componentes.
+
+### 5. Documentación y ejemplos
+
+La documentación técnica, los ejemplos de integración y los fragmentos de código pueden estar sujetos a licencias diferentes. Cada archivo o componente deberá identificar su licencia correspondiente. Si existe una licencia específica para un archivo, esta prevalece sobre cualquier descripción general del repositorio, sin perjuicio de los derechos de terceros.
+
+### 6. Ausencia de autorización implícita
+
+Ninguna publicación, demostración, explicación técnica, repositorio público, acceso a una interfaz, documentación o ejemplo debe interpretarse como una concesión implícita de derechos de propiedad intelectual sobre componentes que no hayan sido expresamente licenciados. Para determinar los permisos aplicables, deberá consultarse siempre la licencia identificada en el archivo, componente o versión correspondiente.
+
+## Mantenimiento técnico de licencias
+
+- **Licencia por archivo:** incorporar identificadores SPDX en los archivos de código cuando corresponda.
+- **Licencia por repositorio:** este repositorio incluye [LICENSE.md](LICENSE.md), que delimita la licencia general de la documentación y sus excepciones.
+- **Inventario de componentes:** mantener este archivo actualizado con las licencias propias y de terceros.
 
 ## Términos usados
 
