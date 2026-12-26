@@ -37,7 +37,11 @@ El operador debe:
 
 La incorporación, elección y permanencia de validadores se rige por las reglas del protocolo y la configuración efectiva del runtime. No se garantiza elección por el solo hecho de registrar un nodo o una cuenta.
 
-La redistribución, reventa, modificación o comercialización del cliente se rige por la licencia de cada componente. No se permite revender software propietario ni retirar avisos de derechos. Una licencia RECC de autorización exige publicar las mejoras cuya modificación haya sido autorizada, conservando el código original y sus licencias.
+La redistribución, reventa, modificación o comercialización del cliente se rige por la licencia de cada componente. No se permite revender software propietario ni retirar avisos de derechos. La modificación de código propietario RECCNETWORK requiere autorización previa y escrita. Cuando se autoricen modificaciones o mejoras, la persona o entidad autorizada deberá entregar a RECCNETWORK el código fuente completo, reproducible y compilable de los cambios realizados, conservar los avisos de copyright, identificadores SPDX, licencias originales y referencias de procedencia, e identificar claramente los archivos originales y las modificaciones introducidas.
+
+La autorización para modificar no concede automáticamente derechos de redistribución, sublicenciamiento, comercialización ni publicación de los cambios. Cualquier permiso adicional deberá quedar expresamente establecido por escrito. RECCNETWORK podrá evaluar, integrar, mantener, modificar y utilizar las mejoras conforme a los derechos acordados. La publicación pública de esas mejoras, su incorporación al cliente oficial y su distribución a terceros quedan a criterio de RECCNETWORK, salvo que exista un acuerdo escrito que establezca algo diferente.
+
+Estas condiciones no sustituyen ni modifican las licencias de componentes de terceros, que conservan sus propios términos y avisos.
 
 ## RPC e infraestructura
 
