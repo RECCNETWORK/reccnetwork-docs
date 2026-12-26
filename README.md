@@ -29,6 +29,7 @@ Consulta los endpoints públicos publicados aquí. La última comprobación docu
 - [Instalar y operar un nodo](docs/run-node.md)
 - [Contratos y activos](docs/contracts-and-assets.md)
 - [RECC Wallet y explorador](docs/wallet-dex-explorer.md)
+- [Puente USDt de Polkadot Asset Hub y RECC](docs/asset-hub-usdt-bridge.md)
 - [Puente BNB: estado](docs/bridge-status.md)
 - [Operación y seguridad](docs/operations-security.md)
 - [Condiciones de uso](docs/terms-of-use.md)
