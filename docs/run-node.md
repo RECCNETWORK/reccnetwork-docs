@@ -5,59 +5,43 @@ Copyright (c) 2026 RECCNETWORK®. RECCNETWORK® — Blockchain Infrastructure & 
 
 # Instalar y operar un nodo RECCNETWORK
 
-## Antes de instalar
+## Estado de la distribución oficial
 
-Usa únicamente el binario y chain spec oficiales correspondientes al runtime activo. No conectes una cadena `dev` o `local` del template al RPC público de RECCNETWORK y no generes un génesis propio para intentar unirte a la red.
+A fecha de 26 de diciembre de 2026, el único repositorio público de RECCNETWORK disponible en GitHub es [reccnetwork-docs](https://github.com/RECCNETWORK/reccnetwork-docs). Ese repositorio publica documentación y no contiene el código fuente del nodo ni una publicación de binarios. La sección de [releases del repositorio](https://github.com/RECCNETWORK/reccnetwork-docs/releases) no contiene releases.
 
-El repositorio de documentación no incluye binarios, chain specs, keystores ni archivos de configuración de producción. Obtén el paquete de nodo y el chain spec desde una publicación autorizada de RECCNETWORK y verifica su hash antes de ejecutarlos.
+Por tanto, actualmente no hay en este repositorio una distribución oficial verificable para instalar. No se publican aquí el nombre del binario, una versión compatible, un enlace de descarga, un hash SHA-256, una chain spec oficial, una firma de release ni un procedimiento de actualización o recuperación. No es posible dar comandos de instalación reproducibles con la información publicada.
 
-## Preparar el servidor
+No uses `solochain-template-node`, un binario de terceros ni una chain spec generada localmente para conectarte a la red pública. El ejemplo anterior de template no era una instrucción oficial de instalación.
 
-1. Instala el binario oficial en una ruta administrada por el sistema.
-2. Crea un usuario de sistema sin permisos de administrador para el servicio.
-3. Usa un directorio de datos exclusivo, con permisos restringidos y espacio SSD suficiente para el modo de almacenamiento configurado.
-4. Abre el puerto P2P configurado para el tráfico entrante y saliente del nodo.
-5. Deja el RPC en loopback o detrás de una red privada autenticada. No expongas métodos de firma o administración a Internet.
-6. Configura un gestor de servicios para iniciar el nodo al arrancar, reiniciarlo ante fallos y enviar sus logs al journal del sistema.
+## Datos necesarios para una instalación verificable
 
-## Ejemplo de arranque de un nodo de lectura
+Antes de publicar un procedimiento de producción, RECCNETWORK debe publicar, para cada release:
 
-Este ejemplo usa nombres de archivo de muestra. Sustitúyelos por el binario y chain spec oficiales entregados para la red:
+- El sistema operativo y la arquitectura compatibles, el nombre exacto del ejecutable y su versión.
+- El enlace oficial al paquete y el hash SHA-256 del archivo descargado. Si se usa firma criptográfica, también la firma y la clave pública oficial por un canal verificable.
+- La chain spec oficial correspondiente a esa versión y su hash o firma.
+- El hash de génesis esperado y los valores de red/runtime con los que el operador puede comparar el nodo.
+- Los comandos exactos de instalación, configuración de servicio, inicio y actualización, con una ruta de reversión compatible.
+- El procedimiento de respaldo y recuperación documentado para esa versión del cliente, incluyendo qué datos se conservan y cuáles pueden reconstruirse.
 
-```sh
-solochain-template-node \
-  --chain /etc/reccnetwork/reccnetwork-chain-spec.json \
-  --base-path /var/lib/reccnetwork \
-  --name recc-full-node \
-  --listen-addr /ip4/0.0.0.0/tcp/30333 \
-  --rpc-port 9944 \
-  --rpc-methods Safe \
-  --no-telemetry
-```
+Hasta que esos elementos estén publicados por RECCNETWORK, no hay una secuencia oficial de comandos que pueda reproducirse desde esta documentación.
 
-El comando ilustra flags del cliente SoloChain. Antes de usarlo, confirma con `solochain-template-node --help` que coinciden con la versión del binario distribuido. Mantén el RPC accesible solo desde localhost, salvo que un proxy autenticado y filtrado lo publique deliberadamente.
+## Comprobaciones de seguridad para operadores
 
-## Verificar sincronización
+- Descarga el cliente y la chain spec únicamente desde un enlace oficial de RECCNETWORK. Comprueba el hash o la firma contra el valor publicado por un canal oficial independiente del archivo descargado.
+- Antes de iniciar el nodo, confirma que la chain spec corresponde al release y que su hash de génesis coincide con el publicado para la red.
+- Mantén el RPC en loopback o detrás de una red privada autenticada. No expongas métodos de firma, administración ni acceso irrestricto a Internet.
+- Ejecuta el servicio con una cuenta del sistema de privilegios mínimos y restringe los permisos del directorio de datos.
+- No publiques ni compartas claves privadas, seeds, keystores, tokens, archivos de configuración privados ni copias que los contengan. No guardes esos datos en este repositorio.
+- No actualices un nodo de producción basándote solo en el número de versión. Confirma la compatibilidad anunciada, verifica el paquete y conserva el procedimiento de reversión oficial.
+- No restaures una base de datos de una versión distinta sin instrucciones de compatibilidad y recuperación publicadas para el cliente oficial.
 
-Con el RPC local disponible, comprueba el nombre de la cadena, la versión y los bloques:
+## Confirmar la red y la sincronización
 
-```sh
-curl -sS http://127.0.0.1:9944 \
-  -H 'content-type: application/json' \
-  --data '{"jsonrpc":"2.0","id":1,"method":"system_chain","params":[]}'
-```
+Cuando exista un cliente oficial publicado y esté disponible un RPC local, el operador deberá comparar la identidad de cadena, el hash de génesis, la versión del runtime, la altura finalizada y el estado de sincronización con los valores publicados para el mismo release. Esta página no proporciona comandos RPC específicos porque todavía no hay una versión oficial del binario ni una especificación de red asociada publicadas aquí.
 
-En una integración WebSocket, consulta también `state_getRuntimeVersion` y `chain_getBlockHash` para el bloque `0`. El nombre, versión y hash de génesis deben coincidir con la publicación y los endpoints oficiales. Compara los bloques finalizados; el mejor bloque puede ir por delante de la finalización.
+La disponibilidad de un endpoint RPC público no sustituye la descarga, verificación ni configuración de un cliente de nodo.
 
-## Servicio y mantenimiento
+## Validadores
 
-- Ejecuta el proceso con un usuario de sistema de privilegios mínimos.
-- Guarda la configuración no secreta en archivos con permisos restringidos y deja secretos fuera del repositorio.
-- Usa snapshots/copias de datos con el nodo detenido cuando el formato del cliente lo requiera; comprueba el archivo y documenta un ensayo de recuperación.
-- Reinicia un nodo a la vez durante mantenimiento y revisa que vuelva a sincronizar y conectarse.
-- Antes de actualizar, confirma el hash del binario y la compatibilidad con el runtime activo; conserva el procedimiento de reversión aprobado.
-- Revisa `system_health`, altura finalizada, peers, logs, espacio libre y estado del servicio.
-
-## Convertirlo en validador
-
-Un nodo sincronizado no se convierte automáticamente en validador. Revisa la [guía de validadores](validators.md) para claves de sesión, staking, registro on-chain y elección.
+La instalación y sincronización de un nodo no lo convierte automáticamente en validador. Consulta la [guía de validadores](validators.md); sigue las instrucciones de claves y staking únicamente cuando correspondan al cliente oficial y a la versión publicada. Nunca compartas seeds ni claves privadas.
