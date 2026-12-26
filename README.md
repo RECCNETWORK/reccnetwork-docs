@@ -24,6 +24,7 @@ Consulta los endpoints públicos publicados aquí. La última comprobación docu
 - [Qué es RECCNETWORK](docs/what-is-reccnetwork.md)
 - [Arquitectura y parámetros de red](docs/architecture.md)
 - [Desarrolladores](docs/developers.md)
+- [Staking y delegación de RTS](docs/staking.md)
 - [Validadores](docs/validators.md)
 - [Instalar y operar un nodo](docs/run-node.md)
 - [Contratos y activos](docs/contracts-and-assets.md)
