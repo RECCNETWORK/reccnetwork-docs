@@ -49,7 +49,7 @@ Esos porcentajes se aplican al presupuesto DAP, no al suministro total. La confi
 
 ### Comisiones y quemas
 
-Las comisiones de red se pagan en RTS y su importe no es una tarifa fija por transacción. La configuración pública no registra una quema automática de las comisiones. El runtime expone una llamada privilegiada `Dap.burn` que puede quemar RTS de una cuenta bajo autorización Root/Sudo; la existencia de esa llamada no demuestra que se haya ejecutado una quema.
+Las comisiones de red se pagan en RTS y su importe no es una tarifa fija por transacción. No se identificó en la metadata consultada una tasa automática de quema de comisiones. El runtime expone la llamada privilegiada `Dap.burn`, que quema RTS de una cuenta bajo autorización Root/Sudo. La existencia de esa llamada no demuestra que se haya ejecutado una quema.
 
 ### Staking y recompensas
 
@@ -64,7 +64,7 @@ RECC se proyecta como un token separado del activo nativo RTS. Su contrato o reg
 - **Función prevista:** activo de reserva económica para el ecosistema RECCNETWORK, con una intención de uso como reserva de valor inspirada en Bitcoin. La comparación describe el propósito planteado; no implica equivalencia técnica, paridad ni garantía de valor.
 - **Suministro objetivo:** 42,000,000 RECC, previsto como suministro fijo. Hasta que se publique el contrato o mecanismo de emisión, esa cantidad no está impuesta on-chain.
 - **Venta anticipada:** se plantea asignar 10,000,000 RECC a una venta anticipada. No hay aquí un contrato de venta ni instrucciones para enviar fondos.
-- **Distribución restante:** se prevé reservar una parte para la red y liberar el resto mediante vesting de hasta 40 años. El porcentaje de cada parte, los beneficiarios, las fechas, la cadencia y las reglas de vesting se publicarán después.
+- **Distribución restante:** se prevé reservar una parte para la red y liberar el resto mediante un vesting de 40 años. El porcentaje de cada parte, los beneficiarios, las fechas, la cadencia y las reglas de vesting se publicarán después.
 - **Uso previsto:** compra, venta y tenencia (holding), sujeto a la publicación del token, sus mecanismos y los mercados compatibles. No se afirma que hoy exista liquidez o una operación disponible.
 
 ### Identificador y diferencia frente a RTS
