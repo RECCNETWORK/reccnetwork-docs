@@ -37,6 +37,10 @@ Consulta los endpoints públicos publicados aquí. La última comprobación docu
 
 Las guías describen el estado observado de la red. Comprueba los datos del runtime y del explorador antes de firmar transacciones: los parámetros que guarda la cadena pueden cambiar.
 
-## Licencias
+## Visibilidad pública, licencias y derechos de uso
 
-Este repositorio es público para consulta. Eso no concede una licencia general sobre herramientas o código de RECCNETWORK. Los componentes de terceros conservan sus licencias originales; cada componente propio mantiene la licencia que figure expresamente en sus archivos. Lee [LICENSING.md](LICENSING.md) antes de reutilizar o redistribuir material.
+La publicación de repositorios, archivos, documentación o código fuente en plataformas públicas permite su consulta, pero no concede por sí sola derechos de uso, modificación, reproducción, distribución, comercialización ni sublicenciamiento. La visibilidad pública y los permisos de propiedad intelectual son independientes.
+
+Cada componente se rige por la licencia que RECCNETWORK identifique expresamente para él. Los componentes de código abierto siguen los términos de su licencia; los componentes propietarios requieren autorización escrita para los permisos adicionales; los componentes de terceros conservan sus licencias y avisos originales. Una licencia específica de archivo prevalece para ese archivo, sin perjuicio de los derechos de terceros.
+
+Consulta [LICENSING.md](LICENSING.md) para ver el alcance completo, las reglas para modificaciones autorizadas y el inventario de licencias. La licencia general de esta documentación y sus excepciones están en [LICENSE.md](LICENSE.md).
