@@ -1,0 +1,22 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*seed*
+*mnemonic*
+*keystore*
+*credential*
+*secret*
+
+# Local editor and build files
+.DS_Store
+.idea/
+.vscode/
+node_modules/
+target/
+dist/
