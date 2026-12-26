@@ -73,7 +73,7 @@ Ninguna publicación, demostración, explicación técnica, repositorio público
 - **Permisiva abierta:** permite usos amplios, incluidos modificación, distribución y comercialización, si se cumplen avisos y condiciones. Apache-2.0 no obliga por sí sola a publicar cambios bajo Apache.
 - **Copyleft:** licencia como GPL que establece condiciones específicas para distribuir obras cubiertas y el código fuente correspondiente. El alcance se determina por componente y licencia.
 - **Source-available / disponible para inspección:** el código se puede leer públicamente, pero esa visibilidad no concede por sí sola permisos para usarlo, modificarlo o redistribuirlo.
-- **Propietaria RECCNETWORK:** requiere autorización escrita para los usos indicados; las modificaciones que se autoricen deben publicarse con el original y los avisos conservados.
+- **Propietaria RECCNETWORK:** requiere autorización escrita para los usos indicados; las modificaciones autorizadas deben entregarse a RECCNETWORK con el código completo y reproducible, conservar el original y sus avisos, e identificar archivos y cambios.
 - **Unlicense:** licencia permisiva orientada a dedicar el material cubierto al dominio público. No se propaga automáticamente a dependencias, marcas o contenido ajeno.
 
 ## Reglas de conservación
