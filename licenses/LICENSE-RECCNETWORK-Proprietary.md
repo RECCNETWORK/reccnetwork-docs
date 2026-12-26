@@ -19,17 +19,31 @@ This operation permission does not allow reselling, redistributing, sublicensing
 
 Any other use of covered RECCNETWORK code requires a separate written license from RECCNETWORK. This includes commercial use, incorporation into another product, redistribution, sublicensing, and modification. Commercial products that independently use public RECCNETWORK RPC interfaces without incorporating covered code remain governed by the network's published service terms, not this source-code license.
 
-## 4. Authorized modifications and publication
+## 4. Written authorization and scope
 
-If RECCNETWORK grants written permission to modify covered code, the licensee must publish the complete source of each authorized modification and improvement in the repository or location designated in that written license before distributing or deploying the modified version. The licensee must preserve the original source, copyright notices, this license identifier, change notices, and all third-party license notices. A licensee may not remove, replace, or narrow an upstream license.
+Any modification, adaptation, or improvement to covered source code requires RECCNETWORK's prior written authorization. The authorization must specify the permitted work, affected components, usage rights, distribution conditions, and, where applicable, commercial conditions.
 
-The written license must state any commercial scope, fees, distribution rights, and publication location. No commercial permission is implied by access to the source or by an approval to test or operate a validator.
+## 5. Obligations for authorized modifications
 
-## 5. Third-party material and trademarks
+When RECCNETWORK authorizes a modification, the licensee must:
+
+1. Deliver to RECCNETWORK the complete source code of all modifications and improvements to the authorized components, including the files needed to reproduce and compile them.
+2. Preserve copyright notices, SPDX identifiers, original licenses, and provenance references.
+3. Clearly identify original files and the changes introduced.
+4. Not remove, replace, or limit licenses applicable to third-party components.
+5. Not distribute or commercialize the modifications unless the written authorization expressly permits it.
+
+RECCNETWORK may evaluate, integrate, maintain, modify, and use the delivered improvements for the development of its products and services, subject to the rights agreed in writing. Public release of modifications, incorporation into the official client, and distribution to third parties remain at RECCNETWORK's discretion unless the written agreement expressly provides otherwise.
+
+Authorization to modify code does not automatically transfer ownership of copyright in the original code or in the licensee's contributions. Ownership and exploitation rights for new contributions must be expressly established in the written authorization.
+
+The written authorization must state any commercial scope, fees, distribution rights, and applicable delivery conditions. No commercial permission is implied by access to source code or by approval to test or operate a validator.
+
+## 6. Third-party material and trademarks
 
 Third-party components remain subject to their own license files and notices. This license does not grant rights to RECCNETWORK®, RECC, any logo, color scheme, domain, or other trademark or brand asset.
 
-## 6. No additional warranty
+## 7. No additional warranty
 
 Except for permissions expressly stated in a signed written license, no rights are granted. This license does not promise availability, fitness for a particular purpose, or support.
 
