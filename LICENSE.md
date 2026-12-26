@@ -1,7 +1,14 @@
-# Derechos sobre este repositorio
+<!--
+SPDX-License-Identifier: CC-BY-4.0
+Copyright (c) 2026 RECCNETWORK®. RECCNETWORK® — Blockchain Infrastructure & Ecosystem. This documentation is licensed CC BY 4.0; RECCNETWORK®, RECC, the logo and visual identity are reserved marks.
+-->
 
-© 2026 RECCNETWORK. Todos los derechos reservados sobre el material original de este repositorio.
+# Licencia de la documentación
 
-El repositorio está publicado para consulta de la documentación de RECCNETWORK. La publicación y el acceso de lectura no conceden, por sí solos, permiso para copiar, modificar, publicar, redistribuir o explotar comercialmente el material original.
+El texto original de documentación de este repositorio se ofrece bajo la licencia [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 
-Un archivo que incluya una licencia expresa se rige por esa licencia para ese archivo y el material al que corresponda. Los avisos y licencias de terceros mantienen su alcance original. Consulta [LICENSING.md](LICENSING.md) para la clasificación por componente.
+Puedes compartir y adaptar esta documentación, incluso con fines comerciales, si das atribución adecuada a **RECCNETWORK® — Blockchain Infrastructure & Ecosystem**, enlazas esta licencia e indicas si hiciste cambios. No sugieras que RECCNETWORK te respalda o aprueba tu adaptación.
+
+La licencia cubre el texto original de documentación. No concede derechos sobre código fuente, componentes de terceros, datos sujetos a otras condiciones, cuentas, infraestructura, nombres de dominio, marcas, logotipos o identidad visual. Los ejemplos de código se licencian por separado cuando su archivo lo indica.
+
+RECCNETWORK®, RECC, el logotipo y los elementos visuales se reservan como marcas registradas de RECCNETWORK. Consulta [Política de marcas](TRADEMARK.md) y [Licencias y titularidad](LICENSING.md).

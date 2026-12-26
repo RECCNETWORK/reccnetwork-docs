@@ -1,3 +1,8 @@
+<!--
+SPDX-License-Identifier: CC-BY-4.0
+Copyright (c) 2026 RECCNETWORK®. RECCNETWORK® — Blockchain Infrastructure & Ecosystem. This documentation is licensed CC BY 4.0; RECCNETWORK®, RECC, the logo and visual identity are reserved marks.
+-->
+
 # Participar como validador
 
 Esta guía resume los requisitos operativos para participar en la seguridad de RECCNETWORK. El runtime público comprobado informó `specVersion 109`; lee sus metadatos actuales antes de vincular saldo o registrar claves.
@@ -16,11 +21,11 @@ Esta guía resume los requisitos operativos para participar en la seguridad de R
 1. Descarga el binario y chain spec oficiales desde una publicación autorizada de RECCNETWORK. Verifica los hashes publicados antes de instalar.
 2. Sincroniza el nodo y comprueba que informa `RECCNETWORK`, el runtime activo y el mismo génesis que los RPC públicos.
 3. Genera o importa las claves de sesión usando el procedimiento seguro del cliente oficial. No pongas seeds o frases semilla en comandos, variables de entorno, tickets, repositorios ni capturas.
-4. Desde una billetera compatible, vincula RTS con la llamada de staking correspondiente y registra la intención de validar con las claves de sesión requeridas por el runtime.
+4. Desde RECC Wallet, vincula RTS con la llamada de staking correspondiente y registra la intención de validar con las claves de sesión requeridas por el runtime.
 5. Comprueba la inclusión y finalización de las llamadas. La elección del validador depende del mecanismo y los parámetros on-chain; registrar la intención no garantiza elección inmediata.
 6. Supervisa sincronización, peers, producción de bloques, finalización, espacio de disco y cambios de runtime. Mantén un procedimiento de actualización y recuperación probado.
 
-Las llamadas concretas, el mínimo de vinculación, la comisión permitida, los periodos de desbloqueo y el sistema de elección se obtienen del runtime activo. No uses cifras de una guía antigua para preparar una operación actual.
+Las llamadas concretas, el mínimo de vinculación, la comisión permitida, los periodos de desbloqueo y el sistema de elección se obtienen del runtime activo. No uses cifras de una guía antigua para preparar una operación actual. La incorporación, elección y permanencia deben seguir las reglas del protocolo y la configuración efectiva del runtime. No se garantiza elección por el solo hecho de registrar un nodo o una cuenta.
 
 ## Operación segura
 

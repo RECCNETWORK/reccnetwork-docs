@@ -1,50 +1,60 @@
+<!--
+SPDX-License-Identifier: CC-BY-4.0
+Copyright (c) 2026 RECCNETWORK®. This document is licensed CC BY 4.0; marks are reserved separately.
+-->
+
 # Licencias y titularidad por componente
 
-Esta página separa tres cosas distintas: quién puede consultar un repositorio, quién es titular de un desarrollo y qué permisos concede la licencia de cada componente. Que un proyecto sea visible en GitHub no convierte automáticamente su código en software de código abierto.
+La red usa software del Polkadot SDK y aplicaciones, herramientas y módulos RECCNETWORK. No hay una licencia única que cubra todos esos componentes. La licencia visible en un archivo o paquete gobierna ese material y no reemplaza licencias de terceros.
 
-## Clasificación comprobada en el árbol de trabajo
+## Inventario y alcance de la revisión
 
-La revisión de manifiestos y encabezados disponible para esta documentación se hizo el 26 de diciembre de 2026. La matriz describe declaraciones existentes; no sustituye una revisión jurídica de autoría, procedencia, dependencias o compatibilidad de distribución.
+Esta tabla se basa en los manifiestos y encabezados del árbol de trabajo local revisado el 26 de diciembre de 2026. El repositorio público `reccnetwork-docs` contiene documentación, no el código fuente del nodo ni de las herramientas. Por eso GitHub no ofrece aquí una auditoría reproducible de cada fuente, archivo generado o dependencia. Los cambios de licencia indicados abajo ya se aplicaron en el árbol de trabajo local; el código no se publicó en este repositorio.
 
-| Componente | Declaración encontrada | Clasificación correcta | Qué significa |
-|---|---|---|---|
-| Workspace del Polkadot SDK | El manifiesto raíz declara `GPL-3.0-only` | Copyleft fuerte para los componentes que efectivamente estén bajo esa licencia | Al distribuir una obra derivada cubierta por GPL-3.0-only, se aplican sus condiciones de redistribución, entrega de código fuente correspondiente y misma licencia. No se debe cambiar a otra licencia sin autorización. |
-| Componentes individuales del Polkadot SDK | Hay manifiestos y avisos específicos por paquete; no todos heredan la licencia raíz | Licencia por componente | Revisar el `Cargo.toml`, encabezado SPDX, avisos y dependencias de cada paquete. Un manifiesto individual puede declarar otra licencia; no asumir que todo el SDK comparte una sola. |
-| Plantillas SoloChain del checkout | Node y runtime declaran `Unlicense` en sus manifiestos individuales | Permisiva, con dedicación al dominio público según el texto de Unlicense | Permite reutilización amplia del material cubierto. Esa declaración no elimina las condiciones de las dependencias externas ni cambia los avisos de otros archivos. |
-| Módulos RECC personalizados que declaran `Apache-2.0` | El manifiesto del paquete declara `Apache-2.0` | Código abierto permisivo | Permite usar, modificar, distribuir y explotar comercialmente el material cubierto, sujeto a conservar la licencia, avisos de copyright y avisos de cambios aplicables. No obliga por sí sola a publicar bajo Apache las modificaciones. |
-| Aplicación móvil `recc-wallet` | El `package.json` declara `Apache-2.0` y el código contiene avisos Apache de SubWallet/Polkadot | Código abierto permisivo según el manifiesto, con avisos de terceros que se deben conservar | La licencia del paquete no elimina copyright, atribuciones o licencias de bibliotecas y código incorporado. No se debe quitar la procedencia SubWallet/Polkadot ni asumir titularidad exclusiva de todo el contenido. |
-| Contrato Solidity y fixtures de bridge en el árbol de trabajo | Los encabezados SPDX declaran `Apache-2.0` | Código abierto permisivo según esos encabezados | Conservar el SPDX, avisos y licencia. La clasificación de licencia no indica que el puente esté activo ni autoriza a presentar esa función como operativa. |
-| Código fuente de RECC sin licencia expresa | No se encontró una declaración de licencia aplicable | Todos los derechos reservados; no hay permiso general de reutilización | Puede ser público para inspección, pero copiarlo, modificarlo, redistribuirlo o usarlo en otro producto requiere autorización del titular. No llamarlo “open source”. |
-| RECC Wallet PWA, sitio y herramientas propias sin licencia expresa | No se encontró una licencia en sus manifiestos principales | Todos los derechos reservados hasta que el titular publique una licencia | La disponibilidad de la aplicación o de su documentación no concede permiso sobre su código, marca o recursos. |
-| Dependencias, SDK de SubWallet y bibliotecas de terceros | Sus propios paquetes, archivos y avisos contienen licencias diversas | Términos de cada tercero | Conservar atribuciones y avisos. Un `package-lock.json` ayuda a identificar paquetes y versiones, pero no sustituye los textos de licencia ni una revisión de redistribución. |
-| Este repositorio de documentación | [LICENSE.md](LICENSE.md) | Consulta pública; material original con todos los derechos reservados | Se puede consultar la información aquí publicada. No se concede una licencia abierta general para reproducir o redistribuir el texto original. |
+| Componente | Evidencia y licencia | Permisos y condiciones |
+|---|---|---|
+| Documentación de este repositorio | [CC BY 4.0](LICENSE.md) | Se puede compartir, adaptar y usar comercialmente con atribución, enlace a la licencia e indicación de cambios. La licencia no incluye marcas, código ajeno ni contenido de terceros. |
+| Ejemplo `examples/connect.mjs` | `Apache-2.0` en el encabezado SPDX | Se puede usar, modificar, distribuir y comercializar respetando Apache-2.0 y sus avisos. La marca RECCNETWORK® queda fuera. |
+| Polkadot SDK en el checkout local | Basado en el commit [`6ab53982513b24e03de15736cb45a87e5daa6919`](https://github.com/paritytech/polkadot-sdk/tree/6ab53982513b24e03de15736cb45a87e5daa6919). El workspace raíz declara `GPL-3.0-only`; algunos paquetes declaran otras licencias. | Cumplir la licencia exacta de cada paquete y archivo. No aplicar GPL-3.0-only al SDK entero ni reemplazar avisos originales por una licencia RECC. |
+| Paquetes del SDK `sp-api` y `sc-service` | En ese checkout, `sp-api` declara `Apache-2.0`; `sc-service` declara `GPL-3.0-or-later WITH Classpath-exception-2.0`. | Los avisos y obligaciones son distintos. Consultar el manifiesto y archivo de licencia de cada crate usado por el build. |
+| Plantillas SoloChain node/runtime | Sus manifiestos individuales declaran `Unlicense`, pero los archivos locales tienen cambios RECC. | La licencia de la plantilla no convierte automáticamente los cambios RECC en Unlicense. Los archivos mezclados conservan los derechos y avisos del código heredado; separar y marcar aportes RECC antes de relicenciar esos archivos. |
+| Código fuente propio RECC: pallets `recc-bridge` y `recc-presale` | Sus `Cargo.toml` y fuentes Rust declaran `LicenseRef-RECCNETWORK-Proprietary`; cada paquete contiene [la licencia RECC](licenses/LICENSE-RECCNETWORK-Proprietary.md). El repositorio público de documentación no incluye estos archivos de código. | El cliente oficial se puede descargar, compilar y operar sin cambios como nodo o validador, sin autorización comercial individual. Modificar, redistribuir o comercializar estos componentes requiere licencia escrita de RECCNETWORK. Las modificaciones autorizadas deben publicarse y conservar el código original y sus avisos. |
+| Contrato RECC y fixtures propios | El contrato y los fixtures locales declaran `LicenseRef-RECCNETWORK-Proprietary`. El baseline histórico `ReccBridgeVaultV1.sol` conserva `Apache-2.0`. | El contrato está en la categoría RECC de autorización. El baseline mantiene Apache-2.0; no se ha cambiado esa licencia. La condición de licencia no indica que el puente esté activo. |
+| RECC Wallet PWA, sitio y herramientas propias | Los archivos fuente RECC revisados llevan `SPDX-License-Identifier: LicenseRef-RECCNETWORK-Proprietary`; los paquetes con `package.json` declaran ese identificador y tienen copia de la licencia. Las dependencias conservan sus licencias. Estas fuentes no están en el repositorio público de documentación. | Consultar la licencia RECC para los permisos aplicables. La operación no modificada del cliente oficial como nodo o validador está permitida sin autorización comercial individual. Otros usos, modificaciones, redistribución o comercialización requieren licencia escrita. Las modificaciones autorizadas se publican y conservan avisos y código original. |
+| Aplicación móvil `apps/recc-wallet` | Su `package.json` declara `Apache-2.0`; el README local identifica origen SubWallet y el código incluye avisos SubWallet/Polkadot. | Conservar Apache-2.0 y todos los avisos de autores y dependencias. El repositorio local no conserva el commit exacto del origen, por lo que la revisión de procedencia no es línea por línea. |
+| Dependencias, SDKs y servicios de terceros | Cada paquete y proveedor publica sus propias licencias o condiciones. | Mantener sus licencias y avisos. Los lockfiles identifican dependencias y versiones, pero no sustituyen los textos de licencia ni una revisión de redistribución. |
+| RPC e infraestructura pública | [Condiciones de uso](docs/terms-of-use.md) | Uso gratuito sujeto a límites técnicos. No se promete disponibilidad continua ni un SLA, salvo publicación expresa. Servicios privados requieren autorización. |
+| Marca, logotipo, nombre y colores | [Política de marcas](TRADEMARK.md) | RECCNETWORK®, RECC, logotipo e identidad visual se reservan. Ninguna licencia de código o documentación concede derechos de marca. |
 
-Referencias de licencia: [manifiesto del Polkadot SDK](https://github.com/paritytech/polkadot-sdk/blob/master/Cargo.toml), [texto GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.html), [texto Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) y [Unlicense](https://unlicense.org/). La revisión de un archivo debe usar la versión del código que realmente se distribuye; la rama actual de un tercero puede cambiar.
+## Licencia RECCNETWORK para código restringido
 
-## Qué significa cada etiqueta
+Los archivos que llevan `SPDX-License-Identifier: LicenseRef-RECCNETWORK-Proprietary` se rigen por la [licencia RECCNETWORK de autorización](licenses/LICENSE-RECCNETWORK-Proprietary.md). La licencia permite inspeccionar y leer el código. También permite obtener, compilar y operar sin cambios el cliente oficial únicamente para operar un nodo o participar como validador bajo las reglas del protocolo.
 
-- **Código abierto permisivo:** una licencia reconocida como Apache-2.0 o MIT autoriza usos amplios, incluidos cambios y distribución, si se cumplen sus avisos y condiciones. “Permisivo” no significa “sin conservar atribuciones”.
-- **Copyleft / compartir bajo la misma licencia:** GPL-3.0-only permite usar y modificar, pero al distribuir una obra derivada cubierta hay que cumplir las obligaciones de esa GPL, incluida la licencia correspondiente y el código fuente requerido. No basta con publicar solo un binario.
-- **Source-available / visible para inspección:** el código se puede leer públicamente, pero la visibilidad no concede los permisos de una licencia de código abierto. Debe decirse “disponible para consulta” o “requiere autorización”, según el caso.
-- **Propietario / todos los derechos reservados:** no hay permiso general para reutilizar, modificar o distribuir. Se necesita autorización escrita del titular para esos usos.
-- **Unlicense:** es una licencia permisiva orientada a dedicar el material cubierto al dominio público; revisar sus términos y la ley aplicable. No se propaga automáticamente a dependencias, marcas o contenido ajeno.
+El uso de esos archivos en otro producto, su redistribución, modificación o comercialización necesita una licencia escrita de RECCNETWORK. Si RECCNETWORK autoriza una modificación, quien la realiza debe publicar el código completo y sus mejoras en el destino indicado por la licencia, conservar el original y todos los avisos, y mantener las licencias de terceros. Crear un producto independiente que solo se conecta a RPC públicos no requiere una licencia de este código.
 
-## Límites importantes
+Esta licencia propietaria no es una licencia de código abierto. Los componentes que declaran Apache-2.0, GPL, Unlicense u otra licencia abierta conservan sus propios permisos.
 
-1. La licencia de un paquete solo cubre el material para el que el licenciante tiene derechos y que ese paquete incluye dentro de su alcance. No convierte código de terceros en propiedad de RECCNETWORK.
-2. No se debe reemplazar una licencia de Polkadot SDK, SubWallet, una dependencia, un contrato o una contribución recibida por una licencia RECCNETWORK distinta sin tener los derechos necesarios.
-3. Las declaraciones SPDX existentes son evidencia de la licencia indicada por el archivo, no una prueba independiente de titularidad. En particular, los módulos RECC con `Apache-2.0` deben conservar ese término mientras esa sea su licencia publicada.
-   Si el titular pretendía restringir un componente que ya fue distribuido bajo Apache-2.0, la licencia no se cambia retroactivamente para copias ya recibidas. Una versión futura solo se puede relicenciar si todos los titulares y contribuyentes necesarios tienen derechos para autorizar el cambio.
-4. El nombre, logotipos, iconos, dominios y demás marcas se administran separadamente de las licencias de software. Una licencia de código no da permiso para usar la marca.
-5. Los datos públicos de la cadena, documentación de terceros y contenido incorporado pueden tener condiciones propias.
+## Términos usados
 
-## Cómo asignar licencia a un componente nuevo
+- **Permisiva abierta:** permite usos amplios, incluidos modificación, distribución y comercialización, si se cumplen avisos y condiciones. Apache-2.0 no obliga por sí sola a publicar cambios bajo Apache.
+- **Copyleft:** licencia como GPL que establece condiciones específicas para distribuir obras cubiertas y el código fuente correspondiente. El alcance se determina por componente y licencia.
+- **Source-available / disponible para inspección:** el código se puede leer públicamente, pero esa visibilidad no concede por sí sola permisos para usarlo, modificarlo o redistribuirlo.
+- **Propietaria RECCNETWORK:** requiere autorización escrita para los usos indicados; las modificaciones que se autoricen deben publicarse con el original y los avisos conservados.
+- **Unlicense:** licencia permisiva orientada a dedicar el material cubierto al dominio público. No se propaga automáticamente a dependencias, marcas o contenido ajeno.
 
-Antes de publicar una herramienta o código, registrar su titular, procedencia, dependencias, licencia de cada archivo y si se permite redistribuirlo. Luego elegir una categoría deliberadamente:
+## Reglas de conservación
 
-1. **Permisiva abierta:** aplicar un texto estándar, como Apache-2.0, y conservar sus avisos.
-2. **Copyleft:** aplicar el texto estándar apropiado y documentar las obligaciones para distribución y código fuente.
-3. **Visible pero restringida:** identificarlo como source-available y describir con precisión los usos permitidos; no usar la etiqueta open source.
-4. **Propietaria:** declarar todos los derechos reservados y el canal de autorización.
+1. No eliminar ni sustituir avisos SPDX, copyright, autoría o licencias de terceros.
+2. No aplicar una licencia RECC a archivos heredados de Polkadot SDK, SubWallet u otros terceros.
+3. En archivos mezclados, separar las partes RECC antes de asignarles una licencia propia. Una declaración del paquete no prueba por sí sola quién posee todos los derechos de su contenido.
+4. Una licencia no se cambia retroactivamente para copias ya distribuidas bajo otros términos. Para relicenciar una versión futura, se requieren derechos de todos los titulares y contribuyentes necesarios.
+5. Las contribuciones nuevas deben identificar autor, procedencia, licencia de las dependencias y destino público de los cambios.
 
-Hasta que cada archivo tenga una licencia compatible y aprobada, no publicar el código propio como si estuviera bajo una licencia distinta de la que ya declara. Esta matriz se limita a orientación de repositorio y no reemplaza asesoría legal.
+## Referencias
+
+- [Polkadot SDK en el commit usado](https://github.com/paritytech/polkadot-sdk/tree/6ab53982513b24e03de15736cb45a87e5daa6919)
+- [SubWallet-Extension](https://github.com/Koniverse/SubWallet-Extension)
+- [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0)
+- [GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.html)
+- [Unlicense](https://unlicense.org/)
+- [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)

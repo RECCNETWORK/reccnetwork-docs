@@ -1,3 +1,8 @@
+<!--
+SPDX-License-Identifier: CC-BY-4.0
+Copyright (c) 2026 RECCNETWORK®. RECCNETWORK® — Blockchain Infrastructure & Ecosystem. This documentation is licensed CC BY 4.0; RECCNETWORK®, RECC, the logo and visual identity are reserved marks.
+-->
+
 # Puente BNB: en pausa
 
 El puente BNB está detenido mientras RECCNETWORK completa su activación. Esta documentación no presenta rutas de depósito o retiro como operativas.

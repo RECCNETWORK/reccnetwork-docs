@@ -1,3 +1,8 @@
+<!--
+SPDX-License-Identifier: CC-BY-4.0
+Copyright (c) 2026 RECCNETWORK®. RECCNETWORK® — Blockchain Infrastructure & Ecosystem. This documentation is licensed CC BY 4.0; RECCNETWORK®, RECC, the logo and visual identity are reserved marks.
+-->
+
 # Guía para desarrolladores
 
 ## Conectar una aplicación
@@ -36,7 +41,7 @@ Currency symbol: RTS
 
 - Las cuentas nativas usan direcciones Substrate codificadas con prefijo SS58 `1985`.
 - Las direcciones EVM son direcciones H160; no son alias de una dirección SS58.
-- El activo nativo RTS tiene 10 decimales en Substrate. El RPC Ethereum representa cantidades con unidades de 18 decimales, conforme al formato de Ethereum.
+- El activo nativo RTS tiene 10 decimales en Substrate. Confirma el factor de conversión nativo/EVM con el runtime activo antes de hacer cálculos o mostrar importes. No asumas que una unidad base Substrate equivale a un wei.
 - No derives, publiques ni solicites claves privadas o frases semilla para conectar una dApp. La aplicación debe pedir firma al usuario desde su billetera.
 
 ## Buenas prácticas de integración
@@ -50,4 +55,4 @@ Currency symbol: RTS
 
 ## Repositorios y licencias
 
-Este repositorio publica la documentación. La visibilidad pública de estas guías no significa que todo el código propio de RECCNETWORK tenga licencia abierta. Revisa [licencias y titularidad](../LICENSING.md) antes de copiar una herramienta, una aplicación o código derivado del Polkadot SDK.
+Este repositorio publica documentación bajo CC BY 4.0 y un [ejemplo Apache-2.0](../examples/connect.mjs). La visibilidad pública de las guías no significa que todo el código propio de RECCNETWORK tenga licencia abierta. Revisa [licencias y titularidad](../LICENSING.md) antes de copiar una herramienta, una aplicación o código derivado del Polkadot SDK.
