@@ -20,6 +20,7 @@ Copyright (c) 2026 RECCNETWORK®. RECCNETWORK® — Blockchain Infrastructure & 
 ## Aplicaciones y estado de servicios
 
 - [RECC Wallet y explorador](wallet-dex-explorer.md)
+- [Preventa RTS y runtime v110](presale-rts.md)
 - [Puente BNB](bridge-status.md)
 - [Seguridad y operación](operations-security.md)
 - [Condiciones de uso de red, RPC y validación](terms-of-use.md)
