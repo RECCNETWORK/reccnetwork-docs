@@ -5,7 +5,7 @@ Copyright (c) 2026 RECCNETWORK®. RECCNETWORK® — Blockchain Infrastructure & 
 
 # Qué es RECCNETWORK
 
-RECCNETWORK es una red blockchain independiente construida con tecnología del Polkadot SDK. La red pública observada responde con el nombre `RECCNETWORK`, runtime `specVersion` 109 y parámetros de cuenta publicados en [Arquitectura](architecture.md).
+RECCNETWORK es una red blockchain independiente construida con tecnología del Polkadot SDK. La red pública observada responde con el nombre `RECCNETWORK`, runtime `specVersion` 110 y parámetros de cuenta publicados en [Arquitectura](architecture.md).
 
 La red combina consenso Aura para producir bloques y GRANDPA para finalizarlos. También ofrece una interfaz JSON-RPC de Revive con compatibilidad de métodos Ethereum y ejecución de contratos mediante PolkaVM.
 
@@ -23,4 +23,4 @@ La disponibilidad de intercambios depende de los pools y de su liquidez. Un pane
 
 ## Puentes
 
-El puente BNB está en pausa. No envíes activos a una dirección o interfaz de puente hasta que RECCNETWORK publique que la ruta está activa y la documentación de operación esté actualizada. Consulta [Estado del puente BNB](bridge-status.md).
+El pago USDT de BNB Smart Chain está habilitado para la preventa y el vault BNB acepta depósitos. Los retiros BNB desde RECC aún no están disponibles en RECC Wallet. Consulta [Estado del puente BNB](bridge-status.md) antes de usar esa ruta.

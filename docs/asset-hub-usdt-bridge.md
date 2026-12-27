@@ -5,11 +5,11 @@ Copyright (c) 2026 RECCNETWORK®. This documentation is licensed CC BY 4.0; mark
 
 # Puente USDt de Polkadot Asset Hub y RECC
 
-Esta guía cubre exclusivamente la ruta **Polkadot Asset Hub ↔ RECC**. No describe el puente BNB. El estado del puente BNB se publica por separado en [Puente BNB: en pausa](bridge-status.md).
+Esta guía cubre exclusivamente la ruta **Polkadot Asset Hub ↔ RECC**. No describe el puente BNB. Consulta por separado el [estado del puente BNB Smart Chain](bridge-status.md).
 
 ## Estado comprobado
 
-En la lectura del runtime RECC del 26 de diciembre de 2026, bloque 137109, runtime v109, la ruta Polkadot Asset Hub estaba registrada y habilitada. La metadata on-chain de Asset Hub identifica el activo 1984 como Tether USD, símbolo USDt y 6 decimales. La ruta RECC lo vincula con el activo local 2, presentado como wUSDT, también con 6 decimales. El servicio observer de la ruta estaba activo al revisar este documento.
+La captura del runtime RECC del 26 de diciembre de 2026, bloque 137109 (V109), registró habilitada la ruta Polkadot Asset Hub. RECCNETWORK ya está en V110 y el pago Asset Hub de la preventa está habilitado. La metadata de Asset Hub identifica el activo 1984 como Tether USD, símbolo USDt y 6 decimales; la ruta RECC lo vincula con el activo local 2, wUSDT, también con 6 decimales. Vuelve a comprobar el estado de los servicios antes de una transferencia puente.
 
 Esto describe el estado observado, que puede cambiar. Antes de enviar fondos, confirma la ruta y los datos del activo en una cartera compatible y verifica que el observer y el runtime sigan disponibles. Una ruta habilitada no garantiza que una operación individual ya se haya completado.
 

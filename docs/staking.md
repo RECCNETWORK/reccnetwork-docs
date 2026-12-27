@@ -9,7 +9,7 @@ Esta guía describe el staking nativo RECCNETWORK. Los parámetros de runtime y 
 
 ## Captura de runtime
 
-Consulta del RPC público Substrate el 26 de diciembre de 2026, bloque 137004 (hash 0x247ab4325a1e5afd944ce254e6a6210d07bd5aa75c2f7e18b26299222a6e32b7). El bloque informó specVersion 109, símbolo RTS y 10 decimales.
+Captura histórica del RPC público Substrate del 26 de diciembre de 2026, bloque 137004 (hash 0x247ab4325a1e5afd944ce254e6a6210d07bd5aa75c2f7e18b26299222a6e32b7), runtime V109. La red ya está en V110; trata los valores tabulados como referencia histórica y vuelve a consultar cada parámetro on-chain antes de firmar.
 
 | Parámetro observado | Valor en el bloque 137004 | Ubicación on-chain para volver a consultar |
 |---|---:|---|
@@ -52,7 +52,7 @@ La nominación es una preferencia para la elección; no garantiza que el validad
 
 La cuenta de staking y las claves de sesión tienen funciones distintas. No publiques ni compartas el material secreto que controla las claves.
 
-1. Prepara un nodo compatible con el runtime activo. Consulta run-node.md: este repositorio no publica un binario oficial ni comandos reproducibles de instalación.
+1. Prepara el cliente oficial Linux x86_64 compatible con V110, publicado en [reccnetwork-node](https://github.com/RECCNETWORK/reccnetwork-node/releases/latest). Verifica los hashes y consulta [Instalar y operar un nodo](run-node.md); la guía documenta que aún falta una multiaddr pública de bootnode.
 2. Genera las claves de sesión con el procedimiento del cliente oficial cuando esa versión esté publicada. Mantén las claves privadas en el host protegido.
 3. Registra las claves públicas mediante Session.set_keys desde la cuenta correspondiente. No copies valores de claves de ejemplos ni de otras cuentas.
 4. Vincula al menos el mínimo vigente con Staking.bond. En el bloque de referencia era 50,000 RTS.

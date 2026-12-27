@@ -7,12 +7,12 @@ Copyright (c) 2026 RECCNETWORK®. RECCNETWORK® — Blockchain Infrastructure & 
 
 ## Datos comprobados
 
-Comprobación de endpoints públicos realizada el 26 de diciembre de 2026:
+Comprobación de endpoints públicos realizada el 27 de diciembre de 2026. Ambos endpoints informaron el mismo hash de génesis y el código runtime activo V110.
 
 | Propiedad | Valor |
 |---|---|
 | Nombre devuelto por la cadena | `RECCNETWORK` |
-| Runtime (`specVersion`) | `109` |
+| Runtime (`specVersion`) | `110` |
 | Prefijo de dirección Substrate (SS58) | `1985` |
 | Símbolo nativo | `RTS` |
 | Decimales nativos | `10` |
@@ -21,7 +21,7 @@ Comprobación de endpoints públicos realizada el 26 de diciembre de 2026:
 | RPC Substrate alternativo | `wss://substrate2.reccnetwork.com` |
 | RPC Revive/Ethereum | `https://revive.reccnetwork.com` |
 
-Los dos RPC Substrate respondieron con el mismo hash de génesis y `specVersion 109`. El RPC Ethereum devolvió Chain ID `0x7d7` y un número de bloque. La interfaz web del explorador y RECC Wallet respondieron correctamente por HTTPS en la comprobación indicada.
+Los dos RPC Substrate respondieron con el mismo hash de génesis `0xb2fcd91f3a771dfe516305a6550b2d057df5e5a044c496c2fe9179881271cf6d` y `specVersion 110`. El `:code` activo coincide en SHA-256 con `reccnetwork-runtime-v110-presale.compact.compressed.wasm` (`caf9c903713ba87bfae68a534d1a1996c4c54c6e05c7ff43a246cded04c39fe2`). El RPC Ethereum mantiene Chain ID `0x7d7`.
 
 ## Consenso y ejecución
 
@@ -38,3 +38,4 @@ El runtime y sus constantes pueden evolucionar mediante actualizaciones de red. 
 - [Explorador RECC](https://reccscan.reccnetwork.com/)
 - [Guía para desarrolladores](developers.md)
 - [Puente BNB: estado](bridge-status.md)
+- [Preventa RTS y runtime v110](presale-rts.md)

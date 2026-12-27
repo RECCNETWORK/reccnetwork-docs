@@ -32,4 +32,4 @@ El RPC Substrate principal es `wss://substrate.reccnetwork.com`, con SS58 prefix
 
 ## Swaps y puente
 
-El panel DEX no garantiza que exista liquidez para un par: confirma los pools activos antes de firmar un swap. El puente BNB está en pausa; no deposites activos en una ruta BNB. Consulta [Estado del puente](bridge-status.md).
+El panel DEX no garantiza que exista liquidez para un par: confirma los pools activos antes de firmar un swap. El pago BNB de preventa está habilitado y el vault BNB acepta depósitos, pero Wallet todavía no ofrece retiros BNB desde RECC. Consulta [Estado del puente](bridge-status.md).

@@ -25,7 +25,7 @@ RTS es el activo nativo de RECCNETWORK. El runtime activo informa símbolo `RTS`
 
 ### Emisión y parámetros monetarios observados
 
-Consulta del RPC público el 26 de diciembre de 2026, bloque 137415, runtime `specVersion 109`:
+Captura histórica del RPC público del 26 de diciembre de 2026, bloque 137415, runtime `specVersion 109`. La red ahora está en V110; esta captura no certifica que los valores de emisión y asignación sigan iguales. Vuelve a leer el runtime actual antes de basarte en ellos.
 
 | Parámetro | Valor observado |
 |---|---:|

@@ -25,7 +25,7 @@ Se puede modificar y distribuir código publicado expresamente bajo una licencia
 
 ## Validadores
 
-RECCNETWORK permite a cualquier persona o entidad descargar, compilar, ejecutar y utilizar las versiones publicadas del cliente conforme a la licencia de cada componente. El repositorio público actual `reccnetwork-docs` contiene documentación, no el código fuente del nodo. La operación de nodos no requiere una autorización comercial individual de RECCNETWORK. Quien cumpla los requisitos técnicos y económicos puede configurar su infraestructura y solicitar participar como validador; la selección y producción de bloques se rigen por el protocolo, y las recompensas son las que establezca la cadena.
+RECCNETWORK permite a cualquier persona o entidad descargar, compilar, ejecutar y utilizar las versiones publicadas del cliente conforme a la licencia de cada componente. `reccnetwork-docs` contiene documentación; el cliente, el chain spec y el bundle de fuente RECC V110 se publican en el repositorio separado [reccnetwork-node](https://github.com/RECCNETWORK/reccnetwork-node). La operación de nodos no requiere una autorización comercial individual de RECCNETWORK. Quien cumpla los requisitos técnicos y económicos puede configurar su infraestructura y solicitar participar como validador; la selección y producción de bloques se rigen por el protocolo, y las recompensas son las que establezca la cadena.
 
 El operador debe:
 

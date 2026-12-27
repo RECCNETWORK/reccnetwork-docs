@@ -7,9 +7,11 @@ Copyright (c) 2026 RECCNETWORK®. This documentation is licensed CC BY 4.0; mark
 
 La participación requiere un nodo compatible con el runtime activo, claves de sesión registradas, RTS vinculado y una llamada de validación aceptada por el runtime. Registrar claves o intención de validar no garantiza elección.
 
-## Distribución del nodo
+## Cliente para validadores
 
-Este repositorio de documentación no publica el binario ni la chain spec del nodo. Consulta [Instalar y operar un nodo](run-node.md) para el estado y las verificaciones disponibles. No uses un binario de template ni una chain spec generada localmente como si fueran oficiales.
+El cliente Linux x86_64, el código RECC V110, el runtime Wasm y el chain spec con génesis verificada se publican en el [release oficial de reccnetwork-node](https://github.com/RECCNETWORK/reccnetwork-node/releases/latest). Verifica los hashes SHA-256 publicados antes de ejecutar los archivos. Consulta [Instalar y operar un nodo](run-node.md) para sus límites de conexión.
+
+El chain spec publica el bootnode `/ip4/2.29.189.232/tcp/30336/p2p/12D3KooWLG3kjYJoZXLyjnrCQ7TKUX8XVPY31FhLkEg6MuEHiNkv`, operado como nodo full no validador. No configures como bootnode las direcciones loopback de los nodos internos.
 
 ## Proceso on-chain
 

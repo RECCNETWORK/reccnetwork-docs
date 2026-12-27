@@ -9,12 +9,12 @@ Documentación pública de la red RECCNETWORK para desarrolladores, operadores d
 
 ## Conexión verificada
 
-Consulta los endpoints públicos publicados aquí. La última comprobación documentada fue el 26 de diciembre de 2026.
+Comprobación de RPC: 27 de diciembre de 2026. Ambos endpoints informan runtime v110 y el mismo hash de génesis.
 
 | Servicio | Dirección | Datos confirmados |
 |---|---|---|
-| RPC Substrate principal | `wss://substrate.reccnetwork.com` | Red `RECCNETWORK`, runtime 109 |
-| RPC Substrate alternativo | `wss://substrate2.reccnetwork.com` | Mismo génesis y runtime 109 |
+| RPC Substrate principal | `wss://substrate.reccnetwork.com` | Red `RECCNETWORK`, runtime 110 |
+| RPC Substrate alternativo | `wss://substrate2.reccnetwork.com` | Mismo génesis y runtime 110 |
 | RPC Revive/Ethereum | `https://revive.reccnetwork.com` | Chain ID `2007` (`0x7d7`) |
 | Explorador | [reccscan.reccnetwork.com](https://reccscan.reccnetwork.com/) | Disponible por HTTPS |
 | RECC Wallet | [reccwallet.reccnetwork.com](https://reccwallet.reccnetwork.com/) | Disponible por HTTPS |
@@ -27,6 +27,7 @@ Consulta los endpoints públicos publicados aquí. La última comprobación docu
 - [Staking y delegación de RTS](docs/staking.md)
 - [Validadores](docs/validators.md)
 - [Instalar y operar un nodo](docs/run-node.md)
+- [Preventa RTS y runtime v110](docs/presale-rts.md)
 - [Contratos y activos](docs/contracts-and-assets.md)
 - [RECC Wallet y explorador](docs/wallet-dex-explorer.md)
 - [Puente USDt de Polkadot Asset Hub y RECC](docs/asset-hub-usdt-bridge.md)
