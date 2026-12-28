@@ -25,4 +25,4 @@ Después de iniciar el cliente, compara el nombre de red, el hash de génesis, l
 
 ## Validadores
 
-La instalación y sincronización de un nodo no lo convierte automáticamente en validador. Consulta la [guía de validadores](validators.md); sigue las instrucciones de claves y staking únicamente con el cliente oficial y el runtime vigente. Nunca compartas seeds ni claves privadas.
+La instalación y sincronización de un nodo no lo convierte automáticamente en validador. Sigue la [guía práctica para operar un validador](validator-operations.md), que cubre servidor, systemd, firewall, sincronización, claves de sesión, staking, verificación, alertas y recuperación. Nunca compartas seeds ni claves privadas.

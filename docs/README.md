@@ -14,6 +14,7 @@ Copyright (c) 2026 RECCNETWORK®. RECCNETWORK® — Blockchain Infrastructure & 
 
 - [Guía de desarrolladores](developers.md)
 - [Participar como validador](validators.md)
+- [Guía práctica de instalación y operación de un validador](validator-operations.md)
 - [Instalar y operar un nodo](run-node.md)
 - [Contratos y activos](contracts-and-assets.md)
 
